@@ -1,0 +1,7 @@
+streamlit
+flax
+jax
+jaxlib
+optax
+pillow
+numpy
